@@ -32,7 +32,7 @@
 <a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce platform and apps, 300K+ users"/></a>&nbsp;<a href="https://www.linkedin.com/in/shakilkhan19/details/projects/"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>
 </p>
 <p align="center">
-<a href="https://www.linkedin.com/in/shakilkhan19/details/projects/"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment Management System: Spring Boot microservices and React"/></a>&nbsp;<a href="https://github.com/shakilkhan1414/bookmate-Laravel_React"><img src="./assets/card-bookmate.svg" width="49%" alt="BookMate: student textbook marketplace"/></a>
+<a href="https://www.linkedin.com/in/shakilkhan19/details/projects/"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment Management System: Spring Boot microservices and React"/></a>&nbsp;<a href="https://github.com/shakilkhan1414/bookmate"><img src="./assets/card-bookmate.svg" width="49%" alt="BookMate: student textbook marketplace"/></a>
 </p>
 
 <p align="center"><sub>SHC100, Green Guard AI and the Recruitment System are client and employer work (code is private). BookMate is open source · <a href="https://bookmate.shakildev.com">live demo</a></sub></p>
