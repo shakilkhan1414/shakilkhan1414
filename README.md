@@ -14,7 +14,7 @@
 
 ### ⚡ What I do
 
-- 🛠️ **Full-stack products end to end:** database design, Laravel & Spring Boot APIs, React / Next.js front ends, Flutter apps
+- 🛠️ **Full-stack applications end to end:** database design, Laravel & Spring Boot APIs, React / Next.js front ends, Flutter apps
 - 🚀 Built **SHC100**, an e-commerce platform and mobile apps used by **300K+ people**
 - 🛰️ Built **Green Guard AI**, a real-time industrial IoT monitoring platform
 - 🤖 Ship faster with AI coding agents (**Claude Code**, **Codex**), with every line reviewed
