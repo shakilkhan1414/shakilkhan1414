@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" width="1280" height="190" role="img" aria-label="Thanks for visiting">
+<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="0.5" stop-color="#4da3ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<filter id="fg" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="fr"><rect width="1280" height="190" rx="22"/></clipPath></defs>
+<g clip-path="url(#fr)">
+<rect width="1280" height="190" fill="#050a14"/>
+<path d="M0 120 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 q80 -14 160 0 t160 0 V190 H0 Z" fill="url(#w)" opacity="0.25"><animateTransform attributeName="transform" type="translate" values="0 0;-320 0" dur="9s" repeatCount="indefinite"/></path>
+<path d="M0 134 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 q65 -10 130 0 t130 0 V190 H0 Z" fill="url(#w)" opacity="0.4"><animateTransform attributeName="transform" type="translate" values="0 0;-260 0" dur="6s" repeatCount="indefinite"/></path>
+<path d="M0 150 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 q50 -8 100 0 t100 0 V190 H0 Z" fill="url(#w)" opacity="0.7"><animateTransform attributeName="transform" type="translate" values="0 0;-200 0" dur="4s" repeatCount="indefinite"/></path>
+<text x="640" y="62" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="22" fill="#e6f1ff" filter="url(#fg)">Thanks for stopping by. Let's build something great.</text>
+<text x="640" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="14" letter-spacing="3" fill="#22d3ee">shakildev.com</text>
+</g>
+</svg>
