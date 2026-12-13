@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="68" viewBox="0 0 280 68">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b3a"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="280" y2="0" spreadMethod="repeat">
+    <stop offset="0" stop-color="#8b5cf6"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-280 0;280 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="ic" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0.08"/></radialGradient>
+  <clipPath id="cl"><rect x="2" y="2" width="276" height="64" rx="15"/></clipPath>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="276" height="64" rx="15" fill="url(#bg)"/>
+<g clip-path="url(#cl)"><rect x="-120" y="0" width="90" height="68" fill="url(#sh)" transform="skewX(-20)">
+  <animate attributeName="x" values="-120;-120;340" keyTimes="0;0.6;1" dur="5s" begin="1.2s" repeatCount="indefinite"/></rect></g>
+<rect x="1.5" y="1.5" width="277" height="65" rx="16" fill="none" stroke="url(#bd)" stroke-width="2"/>
+<circle cx="36" cy="34" r="21" fill="url(#ic)" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.2">
+  <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+<g transform="translate(25 23) scale(1.375)" fill="#8b5cf6" filter="url(#gl)"><path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"/><path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"/></g>
+<text x="70" y="28" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11.5" letter-spacing="2.2" fill="#8b5cf6">EMAIL</text>
+<text x="70" y="50" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6f1ff">Get in touch</text>
+<path d="M246 28 l6 6 -6 6" fill="none" stroke="#8fa7c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.8s" repeatCount="indefinite"/></path>
+</svg>

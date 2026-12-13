@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://shakildev.com"><img src="https://img.shields.io/badge/Portfolio-shakildev.com-22d3ee?style=for-the-badge&labelColor=0a111e" alt="Portfolio"/></a>&nbsp;<a href="https://www.linkedin.com/in/shakilkhan19/"><img src="https://img.shields.io/badge/LinkedIn-shakilkhan19-4da3ff?style=for-the-badge&labelColor=0a111e" alt="LinkedIn"/></a>&nbsp;<a href="mailto:khan.shakil.1414@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-8b5cf6?style=for-the-badge&labelColor=0a111e" alt="Email"/></a>
+<a href="https://shakildev.com"><img src="./assets/btn-portfolio.svg" width="250" alt="Portfolio: shakildev.com"/></a>&nbsp;<a href="https://www.linkedin.com/in/shakilkhan19/"><img src="./assets/btn-linkedin.svg" width="250" alt="LinkedIn: shakilkhan19"/></a>&nbsp;<a href="mailto:khan.shakil.1414@gmail.com"><img src="./assets/btn-email.svg" width="250" alt="Email: get in touch"/></a>
 
 </div>
 
