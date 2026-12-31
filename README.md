@@ -15,7 +15,7 @@
 ### ⚡ What I do
 
 - 🛠️ **Full-stack applications end to end:** database design, Laravel, Spring Boot & NestJS APIs, React / Next.js front ends, Flutter apps
-- 🚀 Built **SHC100**, a pharma e-commerce platform for web, iOS and Android used by **300K+ people**
+- 🚀 Built **SHC100**, a pharma e-commerce platform for web, iOS and Android used by **350K+ people**
 - 🏥 Built **MediCraft**, a multi-tenant hospital management system with NestJS and React
 - 🛰️ Built **Green Guard AI**, a real-time industrial IoT monitoring platform
 - 🤖 Ship faster with AI coding agents (**Claude Code**, **Codex**), with every line reviewed
@@ -30,7 +30,7 @@
 ### 🛰️ Featured projects
 
 <p align="center">
-<a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce for web, iOS and Android, 300K+ users"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-medicraft.svg" width="49%" alt="MediCraft: multi-tenant hospital management system in NestJS and React"/></a>
+<a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce for web, iOS and Android, 350K+ users"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-medicraft.svg" width="49%" alt="MediCraft: multi-tenant hospital management system in NestJS and React"/></a>
 </p>
 <p align="center">
 <a href="https://shakildev.com/#work"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment System for Square Group: Spring Boot microservices with a React careers site and HR portal"/></a>
