@@ -33,7 +33,7 @@
 <a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce for web, iOS and Android, 300K+ users"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-medicraft.svg" width="49%" alt="MediCraft: multi-tenant hospital management system in NestJS and React"/></a>
 </p>
 <p align="center">
-<a href="https://shakildev.com/#work"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment Management System: careers site and HR portal in Spring Boot and React"/></a>
+<a href="https://shakildev.com/#work"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment System for Square Group: Spring Boot microservices with a React careers site and HR portal"/></a>
 </p>
 <p align="center">
 <a href="https://github.com/shakilkhan1414/dinetill-pos-nextjs"><img src="./assets/card-dinetill.svg" width="49%" alt="DineTill: restaurant point of sale in Next.js"/></a>&nbsp;<a href="https://github.com/shakilkhan1414/bookmate"><img src="./assets/card-bookmate.svg" width="49%" alt="BookMate: student textbook marketplace"/></a>
