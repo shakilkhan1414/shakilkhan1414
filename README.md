@@ -14,8 +14,9 @@
 
 ### ⚡ What I do
 
-- 🛠️ **Full-stack applications end to end:** database design, Laravel & Spring Boot APIs, React / Next.js front ends, Flutter apps
-- 🚀 Built **SHC100**, an e-commerce platform and mobile apps used by **300K+ people**
+- 🛠️ **Full-stack applications end to end:** database design, Laravel, Spring Boot & NestJS APIs, React / Next.js front ends, Flutter apps
+- 🚀 Built **SHC100**, a pharma e-commerce platform for web, iOS and Android used by **300K+ people**
+- 🏥 Built **MediCraft**, a multi-tenant hospital management system with NestJS and React
 - 🛰️ Built **Green Guard AI**, a real-time industrial IoT monitoring platform
 - 🤖 Ship faster with AI coding agents (**Claude Code**, **Codex**), with every line reviewed
 - 🌍 **Open to remote & relocation:** full-stack, backend and frontend roles
@@ -23,19 +24,32 @@
 ### 🧠 Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,react,nextjs,ts,js,vue,tailwind,flutter,dart,firebase,mysql,postgres,mongodb,redis,docker,linux,git,github,postman&perline=11&theme=dark" alt="PHP, Laravel, Java, Spring Boot, React, Next.js, TypeScript, JavaScript, Vue, Tailwind CSS, Flutter, Dart, Firebase, MySQL, PostgreSQL, MongoDB, Redis, Docker, Linux, Git, GitHub, Postman"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,nodejs,nestjs,react,nextjs,ts,js,vue,tailwind,flutter,dart,firebase,mysql,postgres,mongodb,redis,prisma,docker,linux,git,github&perline=12&theme=dark" alt="PHP, Laravel, Java, Spring Boot, Node.js, NestJS, React, Next.js, TypeScript, JavaScript, Vue, Tailwind CSS, Flutter, Dart, Firebase, MySQL, PostgreSQL, MongoDB, Redis, Prisma, Docker, Linux, Git, GitHub"/>
 </div>
 
 ### 🛰️ Featured projects
 
 <p align="center">
-<a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce platform and apps, 300K+ users"/></a>&nbsp;<a href="https://www.linkedin.com/in/shakilkhan19/details/projects/"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>
+<a href="https://shc100.squaregroup.com"><img src="./assets/card-shc100.svg" width="49%" alt="SHC100: pharma e-commerce for web, iOS and Android, 300K+ users"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-medicraft.svg" width="49%" alt="MediCraft: multi-tenant hospital management system in NestJS and React"/></a>
 </p>
 <p align="center">
-<a href="https://www.linkedin.com/in/shakilkhan19/details/projects/"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment Management System: Spring Boot microservices and React"/></a>&nbsp;<a href="https://github.com/shakilkhan1414/bookmate"><img src="./assets/card-bookmate.svg" width="49%" alt="BookMate: student textbook marketplace"/></a>
+<a href="https://shakildev.com/#work"><img src="./assets/card-greenguard.svg" width="49%" alt="Green Guard AI: industrial IoT monitoring"/></a>&nbsp;<a href="https://shakildev.com/#work"><img src="./assets/card-recruitment.svg" width="49%" alt="Recruitment Management System: careers site and HR portal in Spring Boot and React"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/shakilkhan1414/dinetill-pos-nextjs"><img src="./assets/card-dinetill.svg" width="49%" alt="DineTill: restaurant point of sale in Next.js"/></a>&nbsp;<a href="https://github.com/shakilkhan1414/bookmate"><img src="./assets/card-bookmate.svg" width="49%" alt="BookMate: student textbook marketplace"/></a>
 </p>
 
-<p align="center"><sub>SHC100, Green Guard AI and the Recruitment System are client and employer work (code is private). BookMate is open source · <a href="https://bookmate.shakildev.com">live demo</a></sub></p>
+<p align="center"><sub>SHC100, MediCraft, Green Guard AI and the Recruitment System are client and employer work, so their code is private.</sub></p>
+
+### 🧪 Try them live
+
+| Project | What it is | Built with | Links |
+|---|---|---|---|
+| 📚 **BookMate** | Student marketplace with 2- and 3-way book swaps | Laravel, React | [Demo](https://bookmate.shakildev.com) · [Code](https://github.com/shakilkhan1414/bookmate) |
+| 🌤️ **Weather Nexus** | 16-day forecast, rain radar and a comparison of 6 weather models | React, TypeScript | [Demo](https://weather.shakildev.com) · [Code](https://github.com/shakilkhan1414/weather-nexus-react) |
+| 💰 **VaultX** | Personal finance tracker that keeps all data in your browser | React, IndexedDB | [Demo](https://vaultx.shakildev.com) · [Code](https://github.com/shakilkhan1414/vaultx-finance-tracker) |
+| 🎬 **Movio** | Movie and TV discovery with trailers and ratings | React, TMDB API | [Demo](https://movio.shakildev.com) · [Code](https://github.com/shakilkhan1414/movio) |
+| 🧺 **Larder & Lather** | Animated landing page for a fictional shop | React, Tailwind | [Demo](https://larder-lather-landing.shakildev.com) · [Code](https://github.com/shakilkhan1414/larder-lather-landingpage-react) |
 
 <br/>
 
